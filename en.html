@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HydroMate - AI Smart Tumbler</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">HydroMate</div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#product">Product</a></li>
+                    <li><a href="#story">Story</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="index.html" class="lang-btn">Korean</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Your Personal<br>Hydration Habit</h1>
+                    <p>HydroMate analyzes your lifestyle patterns and reminds you to drink water at the most optimal moments.</p>
+                    <div class="hero-buttons">
+                        <a href="#product" class="btn btn-primary">Discover Product</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="product-image-container">
+                        <img src="images/product.png" alt="HydroMate AI Smart Tumbler" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-fallback" style="display: none;">
+                            <div class="tumbler-mockup">
+                                <div class="tumbler-cap"></div>
+                                <div class="tumbler-body">
+                                    <div class="tumbler-screen">98%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Section -->
+        <section id="product" class="product">
+            <div class="container text-center">
+                <h2>Innovation for a Smart Life</h2>
+                <p class="section-desc">More than just a water bottle. It's your personalized hydration manager designed for your health.</p>
+                <div class="product-showcase">
+                    <div class="product-image-container large-showcase">
+                        <img src="images/product.png" alt="HydroMate Detail" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-fallback large" style="display: none;">
+                            <div class="tumbler-mockup large">
+                                <div class="tumbler-cap"></div>
+                                <div class="tumbler-body">
+                                    <div class="tumbler-screen">💧</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">💧</div>
+                        <h3>AI Hydration Alerts</h3>
+                        <p>Analyzes your weight, activity levels, and weather to notify you of the optimal time to drink water.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>App Integration</h3>
+                        <p>Syncs in real-time with your smartphone app to view daily, weekly, and monthly hydration stats at a glance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌡️</div>
+                        <h3>Temperature Control</h3>
+                        <p>Premium stainless steel and vacuum insulation keep drinks cold for 24 hours and hot for 12 hours.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔋</div>
+                        <h3>Long-lasting Battery</h3>
+                        <p>Ultra-low power design allows up to 30 days of use on a single charge, reducing charging hassle.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section id="story" class="story">
+            <div class="container story-content">
+                <div class="story-text">
+                    <h2>Our Story</h2>
+                    <p>In our busy daily lives, we often overlook the most basic and important habit: drinking water.</p>
+                    <p>We started with the question, "How can we help people drink water more frequently and healthily?" We realized that beyond simple smartphone reminders, the water bottle we always carry should become smart itself.</p>
+                    <p>That's how HydroMate was born, naturally blending into your life to create a healthier tomorrow.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <h2>Contact Us</h2>
+                    <p>Do you have any questions about HydroMate? Feel free to reach out to us anytime.</p>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="example@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Please enter your message."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 HydroMate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
